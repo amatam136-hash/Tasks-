@@ -1,0 +1,47 @@
+tasks = input ("اكتب مهام اليوم مع وضع فاصله:\n").split("،")
+for t in tasks:
+	finish = input (f"هل أنهيت {t} نعم/لا\n")
+	if finish == "نعم":
+		print ("لا أعرف كيف أقول كلام عاطفي.. لكن استمر")
+	elif finish == "لا":
+		print ("نفذها")
+	else:
+		print ("اكتب نعم/لا.. ما في داعي للعناد")
+	print ("\n _______\n")
+accomplishments = input("هل تريد معرفه التقرير النهائي؟ نعم/لا ")
+if accomplishments == "نعم":
+	print ("")
+elif accomplishments =="لا":
+	print ("حسناً..")
+else:
+	print ("اكتب نعم/لا.. ما في داعي للعناد")
+
+
+
+
+#تعديل
+tasks = input ("اكتب مهام اليوم مع وضع فاصله:\n").split("،")
+d_tasks =[ ]
+a_tasks =[ ]
+
+for t in tasks:
+	print (f"\n{t}\n")
+	finish = input (f"هل أنهيت {t} نعم/لا\n").strip()
+	if finish == "نعم":
+		print ("لا أعرف كيف أقول كلام عاطفي.. لكن استمر")
+		d_tasks.append (t)
+	elif finish == "لا":
+		print ("نفذها")
+		a_tasks.append (t)
+	else:
+		print ("اكتب نعم/لا.. ما في داعي للعناد")
+	print ("_____________")
+	
+	
+accomplishments = input("هل تريد معرفه التقرير النهائي؟ نعم/لا ").strip()
+if accomplishments == "نعم":
+	print (f"انت انتهيت من {d_tasks}\nولم تنهي {a_tasks}")
+elif accomplishments =="لا":
+	print ("حسناً..")
+else:
+	print ("اكتب نعم/لا.. ما في داعي للعناد")
